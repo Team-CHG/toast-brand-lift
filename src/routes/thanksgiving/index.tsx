@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { THANKSGIVING, thanksgivingSchema } from "@/lib/thanksgiving";
 import dinner from "@/assets/thanksgiving-dinner.avif.asset.json";
 import share from "@/assets/thanksgiving-share.jpg.asset.json";
+import latteClub from "@/assets/holiday-latte-club.png.asset.json";
 
 const pageUrl = "https://toastallday.com/thanksgiving";
 const shareUrl = `https://toastallday.com${share.url}`;
@@ -52,7 +53,16 @@ function ThanksgivingPage() {
 
         <section className="bg-background px-6 py-12 md:py-16" aria-labelledby="holiday-special">
           <div className="mx-auto max-w-3xl">
-            <h2 id="holiday-special" className="text-sm font-bold uppercase text-autumn">Holiday Special</h2>
+            <img
+              src={latteClub.url}
+              alt="Holiday Latte Club: peppermint mocha, gingerbread and sugar cookie lattes topped with whipped cream"
+              width={1024}
+              height={1536}
+              loading="lazy"
+              decoding="async"
+              className="mx-auto block h-auto w-full max-w-[560px] object-contain"
+            />
+            <h2 id="holiday-special" className="mt-10 text-sm font-bold uppercase text-autumn">Holiday Special</h2>
             <h3 className="mt-4 text-3xl font-bold leading-tight text-primary md:text-4xl">{THANKSGIVING.dish}</h3>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-primary/85 md:text-lg">{THANKSGIVING.dishDescription}</p>
             <p className="mt-4 text-base font-black text-primary md:text-lg">${THANKSGIVING.price}</p>

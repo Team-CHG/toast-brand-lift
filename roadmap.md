@@ -34,3 +34,6 @@
 ## Holiday gift cards
 - [x] Add homepage-only branded offer modal with approved copy and new-tab purchase link
 - [x] Verify once-per-session behavior, dismissal, and desktop/mobile presentation
+
+## Holiday Latte Club poster (Nov 30 2026)
+- [x] Show the owner-supplied 1024x1536 Holiday Latte Club poster whole, centered and uncropped on the /thanksgiving holiday page (no crop, no overlay, no added text)
