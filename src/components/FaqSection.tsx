@@ -14,7 +14,7 @@ const hoursList = LOCATIONS.map((l) => `${l.name}: ${l.hours.replace(/–/g, "-"
 export const FAQS: Faq[] = [
   {
     question: "Where are Toast! All Day's locations?",
-    answer: `We have 6 locations: ${locationList}.`,
+    answer: `We have 7 locations and growing: ${locationList}.`,
     link: { href: "/locations", label: "See all locations" },
   },
   { question: "What are your hours?", answer: `${hoursList}.` },
