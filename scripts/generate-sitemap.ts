@@ -55,7 +55,6 @@ const staticEntries: SitemapEntry[] = [
   { path: "/blog/soup-salad-sandwich", changefreq: "monthly", priority: "0.6" },
   { path: "/blog/black-friday-gift-card", changefreq: "yearly", priority: "0.6" },
   { path: "/blog/veterans-day", changefreq: "yearly", priority: "0.6" },
-  { path: "/blog/best-brunch", changefreq: "monthly", priority: "0.7" },
   { path: "/blog/best-breakfast-brunch", changefreq: "monthly", priority: "0.7" },
   { path: "/blog/valentines-day", changefreq: "yearly", priority: "0.6" },
   { path: "/blog/best-brunch-charleston", changefreq: "monthly", priority: "0.8" },

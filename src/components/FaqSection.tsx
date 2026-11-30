@@ -59,16 +59,16 @@ export const FAQS: Faq[] = [
   // [CONFIRM] Which locations are dog-friendly?
 ];
 
-const FaqSection = ({ className = "" }: { className?: string }) => (
+const FaqSection = ({ className = "", faqs = FAQS }: { className?: string; faqs?: Faq[] }) => (
   <section aria-labelledby="faq-heading" className={`px-4 py-16 md:py-20 ${className}`}>
     <JsonLd
       data={{
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        mainEntity: FAQS.map((f) => ({
+        mainEntity: faqs.map((f) => ({
           "@type": "Question",
           name: f.question,
-          acceptedAnswer: { "@type": "Answer", text: f.answer },
+          acceptedAnswer: { "@type": "Answer", text: faqs !== FAQS && f.link ? `${f.answer} ${f.link.label}` : f.answer },
         })),
       }}
     />
@@ -77,7 +77,7 @@ const FaqSection = ({ className = "" }: { className?: string }) => (
         Frequently Asked Questions
       </h2>
       <div className="divide-y divide-border border border-border bg-card shadow-soft">
-        {FAQS.map((f) => (
+        {faqs.map((f) => (
           <details key={f.question} className="group px-5 py-4 md:px-7">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left font-bold text-primary [&::-webkit-details-marker]:hidden">
               {f.question}

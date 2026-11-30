@@ -17,7 +17,6 @@ import anniversaryImg from "@/assets/blog/anniversary.jpg";
 import soupSaladSandwichImg from "@/assets/blog/soup-salad-sandwich.jpg";
 import blackFridayGiftCardImg from "@/assets/blog/black-friday-gift-card.jpg";
 import veteransDayImg from "@/assets/blog/veterans-day.jpg";
-import bestBrunchImg from "@/assets/blog/best-brunch.jpg";
 import valentinesDayImg from "@/assets/blog/valentines-day.jpg";
 import bestBrunchCharlestonImg from "@/assets/blog/best-brunch-charleston.jpg";
 import shrimpAndGritsImg from "@/assets/blog/shrimp-and-grits-charleston.jpg";
@@ -32,7 +31,7 @@ import downtownCharlestonImg from "@/assets/blog/downtown-charleston.jpg";
 
 // Shared article data for blog listing and related posts
 export const blogArticles = [
-  { title: "The Best Brunch in Charleston: What Makes Ours Top 25 in the U.S.", description: "Charleston has no shortage of brunch. Here's what earned us a spot on TripAdvisor's Top 25 Best Brunches in the U.S.", image: bestBrunchCharlestonImg, category: "Guides", slug: "best-brunch-charleston", date: "August 2026" },
+  { title: "Best Brunch in Charleston, SC", description: "Explore Toast! All Day's Meeting Street and King Street locations, signature brunch dishes, hours and current menus.", image: bestBrunchCharlestonImg, category: "Guides", slug: "best-brunch-charleston", date: "August 2026" },
   { title: "Where to Get Shrimp and Grits in Charleston (and What Makes Them Lowcountry)", description: "Stone-ground grits, sweet local shrimp, and the sauce that ties it together. A guide to shrimp and grits in Charleston.", image: shrimpAndGritsImg, category: "Guides", slug: "shrimp-and-grits-charleston", date: "August 2026" },
   { title: "What Is Lowcountry Cuisine? A Local's Guide", description: "Rice, shrimp, okra, and Gullah Geechee roots. A plain-spoken guide to Lowcountry cooking and where to taste it.", image: lowcountryCuisineImg, category: "Guides", slug: "what-is-lowcountry-cuisine", date: "August 2026" },
   { title: "Best Breakfast in Mt. Pleasant, SC", description: "Where to eat breakfast in Mt. Pleasant, from early coffee runs to a full sit-down plate off Hungry Neck Blvd.", image: breakfastMtPleasantImg, category: "Guides", slug: "best-breakfast-mt-pleasant", date: "August 2026" },
@@ -50,11 +49,12 @@ export const blogArticles = [
   { title: "New Soup, Salad or Sandwich Combo", description: "Try our new $12 lunch combo featuring fresh soup, crisp salads, and handcrafted sandwiches.", image: soupSaladSandwichImg, category: "Menu", slug: "soup-salad-sandwich", date: "January 2025" },
   { title: "Black Friday $20 Bonus Gift Card", description: "Purchase $50 in gift cards and receive a $20 bonus card.", image: blackFridayGiftCardImg, category: "Promotions", slug: "black-friday-gift-card", date: "December 2024" },
   { title: "Veterans Eat FREE This Veterans Day", description: "We honor our veterans with a free meal on Veterans Day.", image: veteransDayImg, category: "Events", slug: "veterans-day", date: "November 2024" },
-  { title: "Best Brunch in Charleston, SC", description: "Discover why Toast! All Day is voted the best brunch spot in Charleston.", image: bestBrunchImg, category: "News", slug: "best-brunch", date: "March 2026" },
   { title: "Love Is In The Air At Toast!", description: "Celebrate love with our special Valentine's Day menu.", image: valentinesDayImg, category: "Events", slug: "valentines-day", date: "February 2022" }
 ];
 
 interface BlogArticleLayoutProps {
+  /** Route head owns metadata on migrated articles; avoid duplicate tags. */
+  seoHandledByRoute?: boolean;
   seoTitle: string;
   seoDescription: string;
   seoKeywords: string;
@@ -93,6 +93,7 @@ const BlogArticleLayout = ({
   currentSlug,
   faqs,
   locations,
+  seoHandledByRoute = false,
 }: BlogArticleLayoutProps) => {
   const { pathname } = useLocation();
   const url = `https://toastallday.com${pathname}`;
@@ -136,7 +137,7 @@ const BlogArticleLayout = ({
 
   return (
     <div className="min-h-screen bg-background">
-      <SEO title={seoTitle} description={seoDescription} keywords={seoKeywords} type="article" />
+      {!seoHandledByRoute && <SEO title={seoTitle} description={seoDescription} keywords={seoKeywords} type="article" />}
       <JsonLd data={schemas} />
       <FestiveBackdrop />
       <Navigation />

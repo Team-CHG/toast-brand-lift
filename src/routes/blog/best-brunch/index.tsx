@@ -1,6 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
-import BestBrunch from "@/pages/events/BestBrunch";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/blog/best-brunch/")({
-  component: BestBrunch,
+  beforeLoad: () => {
+    throw redirect({ to: "/blog/best-brunch-charleston", statusCode: 301 });
+  },
 });

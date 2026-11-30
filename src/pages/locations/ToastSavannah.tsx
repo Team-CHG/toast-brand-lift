@@ -6,7 +6,7 @@ import SEO from "@/components/SEO";
 import JsonLd from "@/components/JsonLd";
 import FaqSection from "@/components/FaqSection";
 import { getLocation } from "@/lib/locations";
-import { restaurantNode } from "@/lib/locationSchema";
+import { locationRestaurantNode as restaurantNode, locationFaqs } from "@/lib/locationPage";
 import GiftCardSection from "@/components/GiftCardSection";
 import RewardsCtaSection from "@/components/RewardsCtaSection";
 import MenuCarousel from "@/components/MenuCarousel";
@@ -296,7 +296,7 @@ const ToastSavannah = () => {
 
         {/* Rewards CTA Section */}
         <RewardsCtaSection />
-        <FaqSection />
+        <FaqSection faqs={locationFaqs(loc)} />
       </main>
       <Footer />
     </div>

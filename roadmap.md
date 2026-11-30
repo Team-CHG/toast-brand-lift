@@ -44,3 +44,13 @@
 
 ## Footer copyright (Nov 30 2026)
 - [x] Change only the footer copyright from © 2025 to © 2026 and verify the links and sister brand block remain unchanged.
+
+## Brunch post consolidation
+- [x] Merge useful unique duplicate content into the Charleston brunch post using existing site facts, requested title/H1 and a description under 155 characters.
+- [x] Permanently redirect the duplicate and remove it from the blog list and sitemap without changing ordering or waitlist links.
+- [x] Verify the article, redirect, metadata and sitemap.
+
+## Six location FAQs and schema
+- [x] Preserve each location's Restaurant facts and OrderAction, output one Restaurant per page, remove ReserveAction and reservation claims.
+- [x] Add 4–5 visible FAQs with exactly matching FAQPage schema using existing location facts and Toast links.
+- [x] Verify all six pages, unchanged photos/design/prices, Mt. Pleasant address and Savannah wording.
