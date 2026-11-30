@@ -12,5 +12,6 @@
 - Homepage gift card offers keep approved tiers and redemption facts in a pure tested module, with browser-only session scheduling and accessible dismissible dialogs; this prevents repeated prompts and preserves server-rendered page consistency.
 - Keep the homepage hero image and its route preload pointed at the same asset; this avoids loading an obsolete campaign image before the visible hero.
 - Migrated blog articles use native route head metadata and disable layout SEO tags; this preserves one canonical and one set of page-specific metadata.
+- Coming-soon announcements keep supplied facts and a fixed publication date in browser-safe article data, separate from active location records; this prevents unconfirmed locations from entering operational menus and schema.
 - Consolidated blog URLs redirect permanently in route beforeLoad and are excluded from the shared blog list and sitemap generator; this keeps one searchable article without breaking old links.
 - Individual location pages use locationPage helpers for a reservation-free Restaurant node and five FAQs derived from the existing location record; this preserves original schema facts and keeps visible answers and FAQ schema aligned.

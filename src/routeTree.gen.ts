@@ -39,6 +39,7 @@ import { Route as BlogMilitaryDiscountIndexRouteImport } from './routes/blog/mil
 import { Route as BlogShrimpAndGritsCharlestonIndexRouteImport } from './routes/blog/shrimp-and-grits-charleston/index'
 import { Route as BlogSoupSaladSandwichIndexRouteImport } from './routes/blog/soup-salad-sandwich/index'
 import { Route as BlogSouthernBreakfastClassicsIndexRouteImport } from './routes/blog/southern-breakfast-classics/index'
+import { Route as BlogToastAllDayStAugustineComingSoonIndexRouteImport } from './routes/blog/toast-all-day-st-augustine-coming-soon/index'
 import { Route as BlogUnlimitedDrinkPassIndexRouteImport } from './routes/blog/unlimited-drink-pass/index'
 import { Route as BlogValentinesDayIndexRouteImport } from './routes/blog/valentines-day/index'
 import { Route as BlogVeteransDayIndexRouteImport } from './routes/blog/veterans-day/index'
@@ -219,6 +220,12 @@ const BlogSouthernBreakfastClassicsIndexRoute =
     path: '/blog/southern-breakfast-classics/',
     getParentRoute: () => rootRouteImport,
   } as any)
+const BlogToastAllDayStAugustineComingSoonIndexRoute =
+  BlogToastAllDayStAugustineComingSoonIndexRouteImport.update({
+    id: '/blog/toast-all-day-st-augustine-coming-soon/',
+    path: '/blog/toast-all-day-st-augustine-coming-soon/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BlogUnlimitedDrinkPassIndexRoute =
   BlogUnlimitedDrinkPassIndexRouteImport.update({
     id: '/blog/unlimited-drink-pass/',
@@ -347,6 +354,7 @@ export interface FileRoutesByFullPath {
   '/blog/shrimp-and-grits-charleston/': typeof BlogShrimpAndGritsCharlestonIndexRoute
   '/blog/soup-salad-sandwich/': typeof BlogSoupSaladSandwichIndexRoute
   '/blog/southern-breakfast-classics/': typeof BlogSouthernBreakfastClassicsIndexRoute
+  '/blog/toast-all-day-st-augustine-coming-soon/': typeof BlogToastAllDayStAugustineComingSoonIndexRoute
   '/blog/unlimited-drink-pass/': typeof BlogUnlimitedDrinkPassIndexRoute
   '/blog/valentines-day/': typeof BlogValentinesDayIndexRoute
   '/blog/veterans-day/': typeof BlogVeteransDayIndexRoute
@@ -396,6 +404,7 @@ export interface FileRoutesByTo {
   '/blog/shrimp-and-grits-charleston': typeof BlogShrimpAndGritsCharlestonIndexRoute
   '/blog/soup-salad-sandwich': typeof BlogSoupSaladSandwichIndexRoute
   '/blog/southern-breakfast-classics': typeof BlogSouthernBreakfastClassicsIndexRoute
+  '/blog/toast-all-day-st-augustine-coming-soon': typeof BlogToastAllDayStAugustineComingSoonIndexRoute
   '/blog/unlimited-drink-pass': typeof BlogUnlimitedDrinkPassIndexRoute
   '/blog/valentines-day': typeof BlogValentinesDayIndexRoute
   '/blog/veterans-day': typeof BlogVeteransDayIndexRoute
@@ -446,6 +455,7 @@ export interface FileRoutesById {
   '/blog/shrimp-and-grits-charleston/': typeof BlogShrimpAndGritsCharlestonIndexRoute
   '/blog/soup-salad-sandwich/': typeof BlogSoupSaladSandwichIndexRoute
   '/blog/southern-breakfast-classics/': typeof BlogSouthernBreakfastClassicsIndexRoute
+  '/blog/toast-all-day-st-augustine-coming-soon/': typeof BlogToastAllDayStAugustineComingSoonIndexRoute
   '/blog/unlimited-drink-pass/': typeof BlogUnlimitedDrinkPassIndexRoute
   '/blog/valentines-day/': typeof BlogValentinesDayIndexRoute
   '/blog/veterans-day/': typeof BlogVeteransDayIndexRoute
@@ -497,6 +507,7 @@ export interface FileRouteTypes {
     | '/blog/shrimp-and-grits-charleston/'
     | '/blog/soup-salad-sandwich/'
     | '/blog/southern-breakfast-classics/'
+    | '/blog/toast-all-day-st-augustine-coming-soon/'
     | '/blog/unlimited-drink-pass/'
     | '/blog/valentines-day/'
     | '/blog/veterans-day/'
@@ -546,6 +557,7 @@ export interface FileRouteTypes {
     | '/blog/shrimp-and-grits-charleston'
     | '/blog/soup-salad-sandwich'
     | '/blog/southern-breakfast-classics'
+    | '/blog/toast-all-day-st-augustine-coming-soon'
     | '/blog/unlimited-drink-pass'
     | '/blog/valentines-day'
     | '/blog/veterans-day'
@@ -595,6 +607,7 @@ export interface FileRouteTypes {
     | '/blog/shrimp-and-grits-charleston/'
     | '/blog/soup-salad-sandwich/'
     | '/blog/southern-breakfast-classics/'
+    | '/blog/toast-all-day-st-augustine-coming-soon/'
     | '/blog/unlimited-drink-pass/'
     | '/blog/valentines-day/'
     | '/blog/veterans-day/'
@@ -645,6 +658,7 @@ export interface RootRouteChildren {
   BlogShrimpAndGritsCharlestonIndexRoute: typeof BlogShrimpAndGritsCharlestonIndexRoute
   BlogSoupSaladSandwichIndexRoute: typeof BlogSoupSaladSandwichIndexRoute
   BlogSouthernBreakfastClassicsIndexRoute: typeof BlogSouthernBreakfastClassicsIndexRoute
+  BlogToastAllDayStAugustineComingSoonIndexRoute: typeof BlogToastAllDayStAugustineComingSoonIndexRoute
   BlogUnlimitedDrinkPassIndexRoute: typeof BlogUnlimitedDrinkPassIndexRoute
   BlogValentinesDayIndexRoute: typeof BlogValentinesDayIndexRoute
   BlogVeteransDayIndexRoute: typeof BlogVeteransDayIndexRoute
@@ -876,6 +890,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogSouthernBreakfastClassicsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/toast-all-day-st-augustine-coming-soon/': {
+      id: '/blog/toast-all-day-st-augustine-coming-soon/'
+      path: '/blog/toast-all-day-st-augustine-coming-soon'
+      fullPath: '/blog/toast-all-day-st-augustine-coming-soon/'
+      preLoaderRoute: typeof BlogToastAllDayStAugustineComingSoonIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/unlimited-drink-pass/': {
       id: '/blog/unlimited-drink-pass/'
       path: '/blog/unlimited-drink-pass'
@@ -1034,6 +1055,8 @@ const rootRouteChildren: RootRouteChildren = {
   BlogSoupSaladSandwichIndexRoute: BlogSoupSaladSandwichIndexRoute,
   BlogSouthernBreakfastClassicsIndexRoute:
     BlogSouthernBreakfastClassicsIndexRoute,
+  BlogToastAllDayStAugustineComingSoonIndexRoute:
+    BlogToastAllDayStAugustineComingSoonIndexRoute,
   BlogUnlimitedDrinkPassIndexRoute: BlogUnlimitedDrinkPassIndexRoute,
   BlogValentinesDayIndexRoute: BlogValentinesDayIndexRoute,
   BlogVeteransDayIndexRoute: BlogVeteransDayIndexRoute,

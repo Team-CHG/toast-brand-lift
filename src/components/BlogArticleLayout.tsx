@@ -28,9 +28,11 @@ import brunchCocktailsImg from "@/assets/blog/brunch-cocktails.jpg";
 import peachFrenchToastImg from "@/assets/blog/peach-french-toast.jpg";
 import dogFriendlyBrunchImg from "@/assets/blog/dog-friendly-brunch.jpg";
 import downtownCharlestonImg from "@/assets/blog/downtown-charleston.jpg";
+import { stAugustineAnnouncement } from "@/lib/stAugustineAnnouncement";
 
 // Shared article data for blog listing and related posts
 export const blogArticles = [
+  { title: stAugustineAnnouncement.title, description: stAugustineAnnouncement.description, image: bestBrunchCharlestonImg, category: stAugustineAnnouncement.category, slug: stAugustineAnnouncement.slug, date: stAugustineAnnouncement.date },
   { title: "Best Brunch in Charleston, SC", description: "Explore Toast! All Day's Meeting Street and King Street locations, signature brunch dishes, hours and current menus.", image: bestBrunchCharlestonImg, category: "Guides", slug: "best-brunch-charleston", date: "August 2026" },
   { title: "Where to Get Shrimp and Grits in Charleston (and What Makes Them Lowcountry)", description: "Stone-ground grits, sweet local shrimp, and the sauce that ties it together. A guide to shrimp and grits in Charleston.", image: shrimpAndGritsImg, category: "Guides", slug: "shrimp-and-grits-charleston", date: "August 2026" },
   { title: "What Is Lowcountry Cuisine? A Local's Guide", description: "Rice, shrimp, okra, and Gullah Geechee roots. A plain-spoken guide to Lowcountry cooking and where to taste it.", image: lowcountryCuisineImg, category: "Guides", slug: "what-is-lowcountry-cuisine", date: "August 2026" },
@@ -63,6 +65,7 @@ interface BlogArticleLayoutProps {
   category: string;
   title: string;
   date?: string;
+  datePublished?: string;
   children: React.ReactNode;
   currentSlug: string;
   /** Optional FAQ pairs used only for FAQPage structured data */
@@ -89,6 +92,7 @@ const BlogArticleLayout = ({
   category,
   title,
   date,
+  datePublished,
   children,
   currentSlug,
   faqs,
@@ -113,6 +117,7 @@ const BlogArticleLayout = ({
       description: seoDescription,
       image: heroImage.startsWith("http") ? heroImage : `https://toastallday.com${heroImage}`,
       articleSection: category,
+      ...(datePublished ? { datePublished } : {}),
       mainEntityOfPage: { "@type": "WebPage", "@id": url },
       author: { "@type": "Organization", name: "Toast! All Day" },
       publisher: {

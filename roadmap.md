@@ -63,3 +63,8 @@
 ## Rewards FAQ update
 - [x] Replace only the rewards FAQ answer and matching FAQPage / llms.txt text with the exact approved sentence, preserving all sign-up buttons and links.
 - [x] Verify identical visible/search text and unchanged rewards controls.
+
+## St. Augustine blog announcement
+- [x] Add the supplied announcement at its suggested URL and to the top of the blog with November 30, 2026 as its fixed publication date.
+- [x] Use the existing blog presentation and brunch photo, page-specific search metadata and sitemap entry; omit editorial draft notes and unconfirmed alcoholic drinks.
+- [x] Verify listing-to-article navigation, publication date, application link, and desktop/mobile presentation.

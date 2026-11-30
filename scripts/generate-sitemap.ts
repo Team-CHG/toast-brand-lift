@@ -7,6 +7,7 @@ import { createClient } from "@supabase/supabase-js";
 import { LOCATIONS, MENU_GROUPS, fullAddress, type MenuGroupSlug } from "../src/lib/locations";
 import { buildMenu, type SourceCategory, type SourceItem } from "../src/lib/menuBuild";
 import { MENU_OVERRIDE_DATE } from "../src/lib/menuOverrides";
+import { stAugustineAnnouncement } from "../src/lib/stAugustineAnnouncement";
 
 const BASE_URL = "https://toastallday.com";
 
@@ -48,6 +49,7 @@ const staticEntries: SitemapEntry[] = [
   { path: "/download-app", changefreq: "monthly", priority: "0.7" },
   { path: "/franchise", changefreq: "monthly", priority: "0.7" },
   { path: "/blog", changefreq: "weekly", priority: "0.8" },
+  { path: `/blog/${stAugustineAnnouncement.slug}`, lastmod: stAugustineAnnouncement.datePublished, changefreq: "monthly", priority: "0.7" },
   { path: "/blog/download-app", changefreq: "monthly", priority: "0.7" },
   { path: "/blog/unlimited-drink-pass", changefreq: "yearly", priority: "0.6" },
   { path: "/blog/military-discount", changefreq: "yearly", priority: "0.6" },
