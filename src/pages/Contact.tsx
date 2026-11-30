@@ -157,7 +157,7 @@ const Contact = () => {
                       </div>
                       <div className="flex items-start gap-3">
                         <Phone className="h-5 w-5 text-accent mt-1 flex-shrink-0" />
-                        <div><p className="font-medium text-primary">Phone</p><a href="tel:9802588278" className="text-muted-foreground hover:text-accent transition-colors">(980) 258-8278</a></div>
+                        <div><p className="font-medium text-primary">Phone</p><a href="tel:+18439943598" className="text-muted-foreground hover:text-accent transition-colors">(843) 994-3598</a></div>
                       </div>
                       <div className="flex items-start gap-3">
                         <MapPin className="h-5 w-5 text-accent mt-1 flex-shrink-0" />
