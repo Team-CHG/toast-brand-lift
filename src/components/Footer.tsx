@@ -225,7 +225,7 @@ const Footer = () => {
         </div>
         <div className="border-t border-accent/10 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="opacity-90 text-sm">© 2025 Toast All Day. All rights reserved. A Charleston Hospitality Group restaurant.</p>
+            <p className="opacity-90 text-sm">© 2026 Toast All Day. All rights reserved. A Charleston Hospitality Group restaurant.</p>
             <nav className="flex flex-wrap justify-center md:justify-end gap-4 sm:gap-6 text-sm" aria-label="Legal">
               <Link to="/privacy-policy" className="opacity-90 hover:text-accent transition-colors whitespace-nowrap">Privacy Policy</Link>
               <Link to="/terms-of-service" className="opacity-90 hover:text-accent transition-colors whitespace-nowrap">Terms of Service</Link>

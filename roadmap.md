@@ -37,3 +37,10 @@
 
 ## Holiday Latte Club poster (Nov 30 2026)
 - [x] Show the owner-supplied 1024x1536 Holiday Latte Club poster whole, centered and uncropped on the /thanksgiving holiday page (no crop, no overlay, no added text)
+
+## Homepage hero restoration (Nov 30 2026)
+- [x] Replace the Thanksgiving homepage block with the attached breakfast hero and remove only the Thanksgiving navigation links.
+- [x] Verify desktop/mobile display and preservation of pages, gift cards, rewards and ordering/waitlist links.
+
+## Footer copyright (Nov 30 2026)
+- [x] Change only the footer copyright from © 2025 to © 2026 and verify the links and sister brand block remain unchanged.

@@ -10,3 +10,4 @@
 - Seasonal campaign routes keep approved offer facts in a shared typed module used by visible content, structured data and tests; native route head metadata replaces (never duplicates) the SEO component on these routes, and seasonal color accents stay page-scoped.
 - Date-limited homepage popups keep eligibility and offer facts in a pure shared module and use browser effects for scheduling and session storage; this preserves SSR consistency and makes exact campaign boundaries testable.
 - Homepage gift card offers keep approved tiers and redemption facts in a pure tested module, with browser-only session scheduling and accessible dismissible dialogs; this prevents repeated prompts and preserves server-rendered page consistency.
+- Keep the homepage hero image and its route preload pointed at the same asset; this avoids loading an obsolete campaign image before the visible hero.
