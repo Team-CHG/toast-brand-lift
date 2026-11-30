@@ -144,7 +144,7 @@ function generateLlmsTxt(): string {
     "",
     `- [All locations](${BASE_URL}/locations): Addresses, phones and hours for every Toast! All Day restaurant.`,
     `- [Catering](${BASE_URL}/catering): Catering orders from each location.`,
-    `- [Rewards](${BASE_URL}/rewards): The VIP Club rewards program.`,
+    `- [Rewards](${BASE_URL}/rewards): Toast! All Day Rewards members get 30% back.`,
     `- [Blog](${BASE_URL}/blog): Guides to brunch, breakfast and Lowcountry food.`,
     "",
     "## FAQ topics",

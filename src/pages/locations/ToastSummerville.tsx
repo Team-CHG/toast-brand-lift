@@ -128,6 +128,9 @@ const ToastSummerville = () => {
                   <p className="text-foreground leading-relaxed">
                     Located on Old Trolley Road, we're the ideal destination for Summerville residents and visitors looking for the best breakfast and brunch in Dorchester County. With easy access from I-26 and plenty of parking, it's never been easier to enjoy the Toast! experience in Summerville.
                   </p>
+                  <p className="text-foreground leading-relaxed mt-4">
+                    Explore the <Link to="/blog/best-brunch-charleston" className="underline hover:text-accent">best brunch in Charleston</Link>, browse the <Link to="/menus/suburbs" className="underline hover:text-accent">Toast! Summerville menu</Link>, or read our guide to the <Link to="/blog/best-breakfast-summerville" className="underline hover:text-accent">best breakfast in Summerville</Link>.
+                  </p>
                 </div>
 
                 {/* Unique Local Content */}

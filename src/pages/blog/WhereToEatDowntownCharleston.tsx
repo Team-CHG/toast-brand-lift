@@ -46,8 +46,8 @@ const WhereToEatDowntownCharleston = () => (
       the nearest water is.
     </p>
     <p>
-      The fix is simple. Eat a real meal before you start, or plan a proper one for when you finish. We're on Meeting Street and
-      upper King Street, which puts us at both ends of most downtown Charleston itineraries.
+      The fix is simple. Eat a real meal before you start, or plan a proper one for when you finish. <Link to="/locations/toast-meeting">Toast! on Meeting</Link> is on Meeting Street and
+      {" "}<Link to="/locations/toast-king">Toast! on King</Link> is on upper King Street, which puts us at both ends of most downtown Charleston itineraries.
     </p>
     <p>Here's how we'd time it.</p>
 

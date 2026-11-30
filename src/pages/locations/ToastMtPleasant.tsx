@@ -127,6 +127,9 @@ const ToastMtPleasant = () => {
                   <p className="text-foreground leading-relaxed">
                     This spacious location near Belle Hall Shopping Center and Towne Centre is perfect for families, large groups, and anyone seeking a delicious breakfast or brunch in Mt. Pleasant. With a large parking lot and welcoming atmosphere, it's become a go-to destination for East Cooper residents.
                   </p>
+                  <p className="text-foreground leading-relaxed mt-4">
+                    Explore the <Link to="/blog/best-brunch-charleston" className="underline hover:text-accent">best brunch in Charleston</Link>, browse the <Link to="/menus/suburbs" className="underline hover:text-accent">Toast! Mt. Pleasant menu</Link>, or read our guide to the <Link to="/blog/best-breakfast-mt-pleasant" className="underline hover:text-accent">best breakfast in Mt. Pleasant</Link>.
+                  </p>
                 </div>
 
                 {/* Unique Local Content */}

@@ -118,6 +118,9 @@ const ToastMeeting = () => {
                   <p className="text-foreground leading-relaxed">
                     Our downtown Charleston location features a cozy, welcoming atmosphere with both indoor seating and a charming outdoor patio. Whether you're craving our signature chicken and waffles, fluffy buttermilk pancakes, or a refreshing mimosa flight, Toast! on Meeting delivers an unforgettable dining experience in the heart of Charleston.
                   </p>
+                  <p className="text-foreground leading-relaxed mt-4">
+                    <Link to="/blog/best-brunch-charleston" className="underline hover:text-accent">Brunch in downtown Charleston</Link>: browse the <Link to="/menus/meeting-street" className="underline hover:text-accent">Toast! on Meeting menu</Link> or explore <Link to="/locations/toast-king" className="underline hover:text-accent">Toast! on King</Link>.
+                  </p>
                 </div>
 
                 {/* Unique Local Content */}

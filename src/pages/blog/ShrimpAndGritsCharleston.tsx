@@ -94,7 +94,7 @@ const ShrimpAndGritsCharleston = () => (
 
     <h3>Where to eat shrimp and grits in Charleston</h3>
     <p>
-      Downtown, you're never far from a bowl. We serve ours on Meeting Street, a few blocks from the Market, and on upper King
+      Downtown, you're never far from a bowl. We serve ours at <Link to="/locations/toast-meeting">Toast! on Meeting</Link> on Meeting Street, a few blocks from the Market, and at <Link to="/locations/toast-king">Toast! on King</Link> on upper King
       Street where the walk is shorter from the northern hotels. Off the peninsula, you'll find the same bowl in Mt. Pleasant,
       West Ashley, Summerville, and Ladson.
     </p>

@@ -41,7 +41,7 @@ export const FAQS: Faq[] = [
   {
     question: "Is there a rewards program?",
     answer:
-      "Yes, the VIP Club: $5 in points when you sign up, $10 for every $100 spent, double points Mon-Fri 12-3pm, and a birthday surprise.",
+      "Toast! All Day Rewards members get 30% back.",
     link: { href: "/rewards", label: "Join the VIP Club" },
   },
   {

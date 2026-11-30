@@ -115,6 +115,9 @@ const ToastKing = () => {
                   <p className="text-foreground leading-relaxed">
                     Our King Street location is a favorite among shoppers, locals, and visitors alike. With a prime location near Marion Square and the Charleston Museum, it's the ideal spot to fuel up before a day of exploring the historic district or unwind after browsing the city's best boutiques.
                   </p>
+                  <p className="text-foreground leading-relaxed mt-4">
+                    <Link to="/blog/best-brunch-charleston" className="underline hover:text-accent">Brunch in downtown Charleston</Link>: browse the <Link to="/menus/king-street" className="underline hover:text-accent">Toast! on King menu</Link> or explore <Link to="/locations/toast-meeting" className="underline hover:text-accent">Toast! on Meeting</Link>.
+                  </p>
                 </div>
 
                 {/* Unique Local Content */}

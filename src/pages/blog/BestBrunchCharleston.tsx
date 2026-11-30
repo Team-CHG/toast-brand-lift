@@ -86,6 +86,9 @@ const BestBrunchCharleston = () => (
 
     <h2>Plan Your Charleston Brunch</h2>
     <p>
+      Beyond downtown, explore <Link to="/locations/toast-west-ashley">Toast! West Ashley</Link>, <Link to="/locations/toast-mt-pleasant">Toast! Mt. Pleasant</Link>, and <Link to="/locations/toast-summerville">Toast! Summerville</Link> for location details and menus.
+    </p>
+    <p>
       Pick Meeting Street or King Street, review its hours, and browse the menu before heading downtown.
       The <Link to="/locations">locations page</Link> has each restaurant's contact details, online ordering, and waitlist links.
       For a group visit, call your chosen restaurant to discuss your table.

@@ -54,3 +54,12 @@
 - [x] Preserve each location's Restaurant facts and OrderAction, output one Restaurant per page, remove ReserveAction and reservation claims.
 - [x] Add 4–5 visible FAQs with exactly matching FAQPage schema using existing location facts and Toast links.
 - [x] Verify all six pages, unchanged photos/design/prices, Mt. Pleasant address and Savannah wording.
+
+## Charleston internal links
+- [x] Add contextual article, menu and neighboring-location links to the five Charleston-area location pages.
+- [x] Complete the brunch article's five-location links and downtown location links in the three related articles, retaining existing guide links.
+- [x] Verify destinations, no more than three new links per section, and unchanged protected content.
+
+## Rewards FAQ update
+- [x] Replace only the rewards FAQ answer and matching FAQPage / llms.txt text with the exact approved sentence, preserving all sign-up buttons and links.
+- [x] Verify identical visible/search text and unchanged rewards controls.

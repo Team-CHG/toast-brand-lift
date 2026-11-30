@@ -128,6 +128,9 @@ const ToastWestAshley = () => {
                   <p className="text-foreground leading-relaxed">
                     Conveniently located near the Avondale shopping district and Charles Towne Landing State Historic Site, our West Ashley location is perfect for a weekend brunch or a weekday breakfast before exploring Charleston's west side. With easy parking and a welcoming atmosphere, we've become a neighborhood favorite.
                   </p>
+                  <p className="text-foreground leading-relaxed mt-4">
+                    Explore our guide to the <Link to="/blog/best-brunch-charleston" className="underline hover:text-accent">best brunch in Charleston</Link> and browse the <Link to="/menus/suburbs" className="underline hover:text-accent">Toast! West Ashley menu</Link>.
+                  </p>
                 </div>
 
                 {/* Unique Local Content */}

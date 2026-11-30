@@ -95,8 +95,8 @@ const CharlestonBrunchCocktails = () => (
 
     <h2>Brunch drinking in Charleston, practically speaking</h2>
     <p>
-      Downtown, walk or grab a ride. Parking on the peninsula is a hassle sober and worse after two mimosas. Our Meeting Street
-      and King Street rooms are both an easy walk from most hotels. Out in Mt. Pleasant, Summerville, and Ladson you'll park out
+      Downtown, walk or grab a ride. Parking on the peninsula is a hassle sober and worse after two mimosas. <Link to="/locations/toast-meeting">Toast! on Meeting</Link>
+      {" "}and <Link to="/locations/toast-king">Toast! on King</Link> are both an easy walk from most hotels. Out in Mt. Pleasant, Summerville, and Ladson you'll park out
       front, so plan a designated driver.
     </p>
     <p>
