@@ -1,4 +1,4 @@
-import hero from "@/assets/holiday-latte-club-hero.jpg.asset.json";
+import hero from "@/assets/mornings-hero.jpg.asset.json";
 
 const HeroCarousel = () => {
   return (
@@ -9,7 +9,7 @@ const HeroCarousel = () => {
       <h1 id="home-hero-heading" className="sr-only">Toast! All Day: Breakfast, Brunch & Lunch in Charleston, Mt. Pleasant, Summerville & Savannah</h1>
         <img
           src={hero.url}
-          alt="Holiday Latte Club: peppermint mocha, gingerbread, and sugar cookie lattes topped with whipped cream"
+          alt="Your Mornings Deserve Better. Seasonal Sips. Every Day Joy. Three holiday lattes topped with whipped cream, a candy cane, a gingerbread man and sprinkles"
           width={1944}
           height={809}
           fetchPriority="high"
