@@ -82,7 +82,6 @@ const Navigation = () => {
             <a href="/locations" className="text-primary hover:text-accent transition-colors font-medium">Locations</a>
             <a href="/rewards" className="text-primary hover:text-accent transition-colors font-medium">Rewards</a>
             <a href="/catering" className="text-primary hover:text-accent transition-colors font-medium">Catering</a>
-            <Link to="/thanksgiving" className="text-highlight hover:text-highlight/80 transition-colors font-semibold">Thanksgiving</Link>
             <a href="/about" className="text-primary hover:text-accent transition-colors font-medium">About</a>
             <a href="/blog" className="text-primary hover:text-accent transition-colors font-medium">Blog</a>
             <a href="https://order.toasttab.com/egiftcards/toast-charleston" target="_blank" rel="noopener noreferrer" className="text-highlight hover:text-highlight/80 transition-colors font-semibold">Gift Cards</a>
@@ -153,7 +152,6 @@ const Navigation = () => {
               <a href="/locations" className="text-lg font-medium text-primary hover:text-accent transition-colors">Locations</a>
               <a href="/blog" className="text-lg font-medium text-primary hover:text-accent transition-colors">Blog</a>
               <a href="/catering" className="text-lg font-medium text-primary hover:text-accent transition-colors">Catering</a>
-              <Link to="/thanksgiving" onClick={() => setMobileMenuOpen(false)} className="text-lg font-semibold text-highlight hover:text-highlight/80 transition-colors">Thanksgiving</Link>
               <a href="/franchise" className="text-lg font-medium text-primary hover:text-accent transition-colors">Franchise</a>
               <a href="https://payroll.toasttab.com/jobs/chgllc" target="_blank" rel="noopener noreferrer" className="text-lg font-medium text-primary hover:text-accent transition-colors">Careers</a>
               <a href="/contact" className="text-lg font-medium text-primary hover:text-accent transition-colors">Contact Us</a>
