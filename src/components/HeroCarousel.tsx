@@ -1,4 +1,4 @@
-import hero from "@/assets/mornings-hero.jpg.asset.json";
+import hero from "@/assets/mornings-hero-full.jpg.asset.json";
 
 const HeroCarousel = () => {
   return (
@@ -11,7 +11,7 @@ const HeroCarousel = () => {
           src={hero.url}
           alt="Your Mornings Deserve Better. Seasonal Sips. Every Day Joy. Three holiday lattes topped with whipped cream, a candy cane, a gingerbread man and sprinkles"
           width={1944}
-          height={809}
+          height={1000}
           fetchPriority="high"
           decoding="async"
           className="block h-auto w-full object-contain"
