@@ -27,7 +27,7 @@ const sisterBrandGiftCards = [
 
 const Footer = () => {
   return (
-    <footer className="relative bg-gradient-to-b from-background to-accent/5 text-primary py-16 border-t border-accent/10" role="contentinfo">
+    <footer className="relative bg-gradient-to-b from-background to-accent/5 text-primary pt-16 pb-40 md:pb-16 border-t border-accent/10" role="contentinfo">
       {/* Decorative top accent */}
       <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-accent via-highlight to-accent" />
       

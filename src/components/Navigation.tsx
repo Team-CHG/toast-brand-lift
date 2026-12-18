@@ -26,6 +26,7 @@ const Navigation = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
+    <>
     <nav className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-accent/10 shadow-[0_2px_20px_-8px_rgba(119,157,199,0.25)]">
       <div className="container mx-auto px-4 lg:px-6">
         <div className="flex items-center justify-between h-20 md:h-24">
@@ -120,6 +121,25 @@ const Navigation = () => {
             </DropdownMenu>
           </div>
 
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <button
+                type="button"
+                data-testid="mobile-header-order"
+                className="md:hidden ml-auto mr-1 inline-flex min-h-[40px] items-center whitespace-nowrap rounded-lg bg-highlight px-3.5 text-sm font-bold text-highlight-foreground shadow-sm"
+              >
+                Order Online
+              </button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end" sideOffset={8} className="md:hidden z-50 w-60 bg-white border-accent/10">
+              {locations.map((location) => (
+                <DropdownMenuItem key={location.name} asChild>
+                  <a href={location.orderUrl} target="_blank" rel="noopener noreferrer" className="min-h-[44px] cursor-pointer text-base">{location.name}</a>
+                </DropdownMenuItem>
+              ))}
+            </DropdownMenuContent>
+          </DropdownMenu>
+
           <button
             className="xl:hidden p-2 transition-transform hover:translate-x-1"
             aria-label={mobileMenuOpen ? "Close navigation" : "Open navigation"}
@@ -181,6 +201,38 @@ const Navigation = () => {
         )}
       </div>
     </nav>
+
+    {/* Sticky mobile ordering bar — sits outside <nav> so its fixed position is not captured by the nav's backdrop filter. */}
+    <div
+      data-testid="mobile-order-bar"
+      className="fixed bottom-0 left-0 right-0 z-40 md:hidden border-t border-accent/10 bg-white/85 backdrop-blur-md shadow-[0_-4px_20px_-8px_rgba(0,0,0,0.2)] pb-[env(safe-area-inset-bottom)]"
+    >
+      <div className="px-4 py-3">
+        <DropdownMenu>
+          <DropdownMenuTrigger asChild>
+            <button
+              type="button"
+              className="flex min-h-[48px] w-full items-center justify-center rounded-lg bg-highlight text-base font-bold text-highlight-foreground shadow-lg"
+            >
+              Order Online
+            </button>
+          </DropdownMenuTrigger>
+          <DropdownMenuContent
+            side="top"
+            align="center"
+            sideOffset={10}
+            className="md:hidden z-50 w-(--radix-dropdown-menu-trigger-width) bg-white border-accent/10 p-2"
+          >
+            {locations.map((location) => (
+              <DropdownMenuItem key={location.name} asChild>
+                <a href={location.orderUrl} target="_blank" rel="noopener noreferrer" className="min-h-[48px] cursor-pointer text-base font-medium">{location.name}</a>
+              </DropdownMenuItem>
+            ))}
+          </DropdownMenuContent>
+        </DropdownMenu>
+      </div>
+    </div>
+    </>
   );
 };
 
