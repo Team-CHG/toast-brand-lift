@@ -121,25 +121,6 @@ const Navigation = () => {
             </DropdownMenu>
           </div>
 
-          <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-              <button
-                type="button"
-                data-testid="mobile-header-order"
-                className="md:hidden ml-auto mr-1 inline-flex min-h-[40px] items-center whitespace-nowrap rounded-lg bg-highlight px-3.5 text-sm font-bold text-highlight-foreground shadow-sm"
-              >
-                Order Online
-              </button>
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end" sideOffset={8} className="md:hidden z-50 w-60 bg-white border-accent/10">
-              {locations.map((location) => (
-                <DropdownMenuItem key={location.name} asChild>
-                  <a href={location.orderUrl} target="_blank" rel="noopener noreferrer" className="min-h-[44px] cursor-pointer text-base">{location.name}</a>
-                </DropdownMenuItem>
-              ))}
-            </DropdownMenuContent>
-          </DropdownMenu>
-
           <button
             className="xl:hidden p-2 transition-transform hover:translate-x-1"
             aria-label={mobileMenuOpen ? "Close navigation" : "Open navigation"}
@@ -154,8 +135,46 @@ const Navigation = () => {
           </button>
         </div>
 
+        <div data-testid="mobile-action-strip" className="md:hidden grid grid-cols-2 gap-2.5 px-0 pb-3 pt-1">
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <button
+                type="button"
+                className="inline-flex min-h-[44px] items-center justify-center gap-1 whitespace-nowrap rounded-lg bg-highlight hover:bg-highlight/90 text-sm font-bold text-highlight-foreground shadow-sm"
+              >
+                Order Online <ChevronDown className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="start" sideOffset={8} className="md:hidden z-[60] w-64 bg-white border-accent/10 p-2">
+              {locations.map((location) => (
+                <DropdownMenuItem key={location.name} asChild>
+                  <a href={location.orderUrl} target="_blank" rel="noopener noreferrer" className="min-h-[44px] cursor-pointer text-base">{location.name}</a>
+                </DropdownMenuItem>
+              ))}
+            </DropdownMenuContent>
+          </DropdownMenu>
+
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <button
+                type="button"
+                className="inline-flex min-h-[44px] items-center justify-center gap-1 whitespace-nowrap rounded-lg border-2 border-primary/25 bg-background text-sm font-semibold text-primary"
+              >
+                Get in Line <ChevronDown className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end" sideOffset={8} className="md:hidden z-[60] w-64 bg-white border-accent/10 p-2">
+              {locations.map((location) => (
+                <DropdownMenuItem key={location.name} asChild>
+                  <a href={location.waitlistUrl} target="_blank" rel="noopener noreferrer" className="min-h-[44px] cursor-pointer text-base">{location.name}</a>
+                </DropdownMenuItem>
+              ))}
+            </DropdownMenuContent>
+          </DropdownMenu>
+        </div>
+
         {mobileMenuOpen && (
-          <div className="xl:hidden py-6 border-t border-accent/10 max-h-[calc(100vh-5rem)] overflow-y-auto">
+          <div className="xl:hidden py-6 border-t border-accent/10 max-h-[calc(100vh-140px)] md:max-h-[calc(100vh-5rem)] overflow-y-auto">
             <div className="flex flex-col gap-4">
               <div className="space-y-2">
                 <p className="text-sm font-semibold text-muted-foreground px-2">Menu</p>
@@ -202,36 +221,8 @@ const Navigation = () => {
       </div>
     </nav>
 
-    {/* Sticky mobile ordering bar — sits outside <nav> so its fixed position is not captured by the nav's backdrop filter. */}
-    <div
-      data-testid="mobile-order-bar"
-      className="fixed bottom-0 left-0 right-0 z-40 md:hidden border-t border-accent/10 bg-white/85 backdrop-blur-md shadow-[0_-4px_20px_-8px_rgba(0,0,0,0.2)] pb-[env(safe-area-inset-bottom)]"
-    >
-      <div className="px-4 py-3">
-        <DropdownMenu>
-          <DropdownMenuTrigger asChild>
-            <button
-              type="button"
-              className="flex min-h-[48px] w-full items-center justify-center rounded-lg bg-highlight text-base font-bold text-highlight-foreground shadow-lg"
-            >
-              Order Online
-            </button>
-          </DropdownMenuTrigger>
-          <DropdownMenuContent
-            side="top"
-            align="center"
-            sideOffset={10}
-            className="md:hidden z-50 w-(--radix-dropdown-menu-trigger-width) bg-white border-accent/10 p-2"
-          >
-            {locations.map((location) => (
-              <DropdownMenuItem key={location.name} asChild>
-                <a href={location.orderUrl} target="_blank" rel="noopener noreferrer" className="min-h-[48px] cursor-pointer text-base font-medium">{location.name}</a>
-              </DropdownMenuItem>
-            ))}
-          </DropdownMenuContent>
-        </DropdownMenu>
-      </div>
-    </div>
+    {/* Reserves room on phones for the action strip that makes the fixed header taller. */}
+    <div aria-hidden="true" className="h-[60px] md:hidden" />
     </>
   );
 };

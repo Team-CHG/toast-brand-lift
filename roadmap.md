@@ -69,6 +69,6 @@
 - [x] Use the existing blog presentation and brunch photo, page-specific search metadata and sitemap entry; omit editorial draft notes and unconfirmed alcoholic drinks.
 - [x] Verify listing-to-article navigation, publication date, application link, and desktop/mobile presentation.
 
-## Mobile Order Online
-- [x] Add a phone-only Order Online button to the header and a sticky bottom ordering bar with the six-location picker; desktop unchanged.
-- [x] Verify at 390px and 320px: both pickers, footer clearance, navigation drawer above the bar, desktop hidden.
+## Mobile top bar ordering
+- [x] On phones, show Order Online and Get in Line side by side in the top bar with their location pickers; no floating bottom bar; desktop unchanged.
+- [x] Verify at 390px and 320px that page tops clear the taller top bar, both pickers list six locations, and tablet/desktop are unchanged.
