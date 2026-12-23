@@ -25,9 +25,10 @@ const SLIDE_IMAGES = [
 
 type SlideAction = "menu" | "order" | "waitlist";
 
-const SLIDES: { headline: string; subhead: string; button: string; action: SlideAction; caption: string }[] = [
+const SLIDES: { headline: string; lines?: [string, string]; subhead: string; button: string; action: SlideAction; caption: string }[] = [
   {
     headline: "Seasonal Sips. Every Day Joy.",
+    lines: ["Seasonal Sips.", "Every Day Joy."],
     subhead: "Handcrafted lattes and morning favorites brewed fresh all day at Toast! All Day.",
     button: "View Menu",
     action: "menu",
@@ -54,7 +55,7 @@ const SWIPE_THRESHOLD_PX = 40;
 const COUNT = SLIDES.length;
 
 const ctaClass =
-  "inline-flex h-[52px] min-w-[180px] items-center justify-center gap-2 rounded-xl bg-highlight px-7 text-base font-bold uppercase tracking-wide text-highlight-foreground shadow-md transition-colors hover:bg-highlight/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight";
+  "inline-flex h-11 min-w-[150px] items-center justify-center gap-2 rounded-xl bg-highlight px-5 text-sm font-bold sm:h-[52px] sm:min-w-[180px] sm:px-7 sm:text-base uppercase tracking-wide text-highlight-foreground shadow-md transition-colors hover:bg-highlight/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight";
 
 const HeroCarousel = () => {
   const [index, setIndex] = useState(0);
@@ -147,7 +148,7 @@ const HeroCarousel = () => {
                 {/* Scrims keep the copy and controls crisp over the photo. */}
                 <div
                   aria-hidden
-                  className={`absolute inset-x-0 top-0 h-3/5 bg-linear-to-b to-transparent lg:inset-y-0 lg:h-auto lg:w-2/3 lg:bg-linear-to-r ${light ? "from-background/85 via-background/40" : "from-foreground/85 via-foreground/55"}`}
+                  className={`absolute inset-x-0 top-0 h-3/5 bg-linear-to-b to-transparent sm:inset-y-0 sm:h-auto sm:w-2/3 sm:bg-linear-to-r ${light ? "from-background/85 via-background/40" : "from-foreground/85 via-foreground/55"}`}
                 />
                 <div
                   aria-hidden
@@ -157,19 +158,23 @@ const HeroCarousel = () => {
 
               <div className="flex flex-1 flex-col lg:absolute lg:inset-0 lg:justify-center">
                 <div className="container mx-auto px-5 lg:px-6">
-                  <div className="lg:w-1/2 lg:max-w-xl">
+                  <div className="lg:flex lg:w-1/2 lg:max-w-xl lg:flex-col">
+                    {/* Below lg the headline and button sit on the photo; from lg they join the copy column. */}
+                    <div className="absolute inset-x-5 top-5 sm:top-[25vw] sm:max-w-[26rem] sm:-translate-y-1/2 lg:contents">
                     <h2
                       id={headingId}
-                      className={`hero-slide-rise absolute inset-x-5 top-5 text-[1.75rem] font-bold uppercase leading-[1.05] text-balance sm:top-8 sm:text-4xl lg:static lg:text-5xl xl:text-[3.6rem] ${light ? "text-primary" : "text-primary-foreground"}`}
+                      className={`hero-slide-rise text-[1.75rem] font-bold uppercase leading-[1.05] text-balance sm:text-4xl md:text-[2.3rem] lg:order-1 lg:text-5xl xl:text-[3.6rem] ${light ? "text-primary" : "text-primary-foreground"}`}
                     >
-                      {slide.headline}
+                      {slide.lines ? (
+                        <>
+                          <span className="block">{slide.lines[0]}</span>{" "}
+                          <span className="block">{slide.lines[1]}</span>
+                        </>
+                      ) : (
+                        slide.headline
+                      )}
                     </h2>
-                    <p
-                      className={`hero-slide-rise hero-slide-rise-2 pt-6 text-base text-foreground lg:pt-5 lg:text-lg ${light ? "" : "lg:text-primary-foreground"}`}
-                    >
-                      {slide.subhead}
-                    </p>
-                    <div className="hero-slide-rise hero-slide-rise-3 pb-8 pt-5 lg:pb-0 lg:pt-8">
+                    <div className="hero-slide-rise hero-slide-rise-3 pt-4 sm:pt-5 lg:order-3 lg:pt-8">
                       {slide.action === "menu" ? (
                         <Link to="/menus" className={ctaClass} aria-describedby={headingId}>
                           {slide.button}
@@ -200,6 +205,12 @@ const HeroCarousel = () => {
                         </DropdownMenu>
                       )}
                     </div>
+                    </div>
+                    <p
+                      className={`hero-slide-rise hero-slide-rise-2 py-6 text-base text-foreground lg:order-2 lg:pb-0 lg:pt-5 lg:text-lg ${light ? "" : "lg:text-primary-foreground"}`}
+                    >
+                      {slide.subhead}
+                    </p>
                   </div>
                 </div>
               </div>
