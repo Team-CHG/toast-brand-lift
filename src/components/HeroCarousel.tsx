@@ -10,17 +10,17 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { LOCATIONS } from "@/lib/locations";
 import lattesPhoto from "@/assets/home-slide-lattes-clear.jpg.asset.json";
-import pancakesPhoto from "@/assets/home-slide-pancakes.jpg.asset.json";
-import frenchToastPhoto from "@/assets/home-slide-french-toast.jpg.asset.json";
+import brunchTablePhoto from "@/assets/home-slide-brunch-table.jpg.asset.json";
+import breakfastTablePhoto from "@/assets/home-slide-breakfast-table.jpg.asset.json";
 
 /**
- * Swap slide photos here. Each is a 1920x960 landscape photo with the dish
- * on the right half; `tone` says whether the photo's left side is light or dark.
+ * Swap slide photos here. Each is a 1920x960 landscape photo; `tone` says
+ * whether the copy over its left side sits on a light or a dark wash.
  */
 const SLIDE_IMAGES = [
   { src: lattesPhoto.url, alt: "Three seasonal lattes topped with whipped cream", tone: "light" },
-  { src: pancakesPhoto.url, alt: "A stack of buttermilk pancakes with fresh berries and syrup", tone: "dark" },
-  { src: frenchToastPhoto.url, alt: "French toast with berries and eggs on a sunlit brunch table", tone: "dark" },
+  { src: brunchTablePhoto.url, alt: "A brunch table with an omelet and biscuit, eggs Benedict with grits, and a berry-topped waffle", tone: "dark" },
+  { src: breakfastTablePhoto.url, alt: "A breakfast table with a biscuit sandwich, a plate of eggs, sausage, greens and toast, and a shrimp Caesar salad", tone: "dark" },
 ] as const;
 
 type SlideAction = "menu" | "order" | "waitlist";
@@ -38,14 +38,14 @@ const SLIDES: { headline: string; subhead: string; button: string; action: Slide
     subhead: "From Southern classics to crave-worthy breakfast plates, order your favorites ahead for easy pickup.",
     button: "Order Now",
     action: "order",
-    caption: "Buttermilk Pancakes",
+    caption: "Brunch Favorites",
   },
   {
     headline: "Less Waiting, More Brunching",
     subhead: "Join the waitlist online before you head over so your table is ready when you arrive.",
     button: "Get in Line",
     action: "waitlist",
-    caption: "Cinnamon Brioche French Toast",
+    caption: "Breakfast Classics",
   },
 ];
 
