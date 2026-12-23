@@ -72,3 +72,8 @@
 ## Mobile top bar ordering
 - [x] On phones, show Order Online and Get in Line side by side in the top bar with their location pickers; no floating bottom bar; desktop unchanged.
 - [x] Verify at 390px and 320px that page tops clear the taller top bar, both pickers list six locations, and tablet/desktop are unchanged.
+
+## Homepage hero slides
+- [x] Replace the static homepage banner with three slides (lattes, pancakes, French toast) that slide every 9 seconds, loop, swipe on touch screens, and have dots, a caption and a pause button but no arrows.
+- [x] Order Now and Get in Line open the six-location pickers from the shared location records; View Menu goes to the menus page.
+- [x] Verify desktop, tablet and phone layouts, auto-advance, pause, swipe and picker links.

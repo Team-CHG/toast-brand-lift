@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import Index from "@/pages/Index";
-import hero from "@/assets/mornings-hero.jpg.asset.json";
+import hero from "@/assets/home-slide-lattes-clear.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
     ],
     links: [
       { rel: "canonical", href: "https://toastallday.com/" },
-      // Preload the homepage's exact displayed image.
+      // Preload the first hero slide, the image shown on load.
       {
         rel: "preload",
         as: "image",

@@ -300,3 +300,14 @@
   .thanksgiving-hero { height: 650px; }
   .thanksgiving-photo { object-position: 65% bottom; }
 }
+
+/* Homepage hero slides: copy fades and rises as its slide becomes active. */
+@keyframes hero-slide-rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-slide-active .hero-slide-rise { animation: hero-slide-rise 600ms ease-out both; }
+  .hero-slide-active .hero-slide-rise-2 { animation-delay: 120ms; }
+  .hero-slide-active .hero-slide-rise-3 { animation-delay: 240ms; }
+}

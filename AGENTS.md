@@ -10,7 +10,7 @@
 - Seasonal campaign routes keep approved offer facts in a shared typed module used by visible content, structured data and tests; native route head metadata replaces (never duplicates) the SEO component on these routes, and seasonal color accents stay page-scoped.
 - Date-limited homepage popups keep eligibility and offer facts in a pure shared module and use browser effects for scheduling and session storage; this preserves SSR consistency and makes exact campaign boundaries testable.
 - Homepage gift card offers keep approved tiers and redemption facts in a pure tested module, with browser-only session scheduling and accessible dismissible dialogs; this prevents repeated prompts and preserves server-rendered page consistency.
-- Keep the homepage hero image and its route preload pointed at the same asset; this avoids loading an obsolete campaign image before the visible hero.
+- Keep the first homepage hero slide and its route preload pointed at the same asset, with slide photos listed in one array at the top of the hero component; this avoids preloading an image the visitor does not see first.
 - Migrated blog articles use native route head metadata and disable layout SEO tags; this preserves one canonical and one set of page-specific metadata.
 - Coming-soon announcements keep supplied facts and a fixed publication date in browser-safe article data, separate from active location records; this prevents unconfirmed locations from entering operational menus and schema.
 - Consolidated blog URLs redirect permanently in route beforeLoad and are excluded from the shared blog list and sitemap generator; this keeps one searchable article without breaking old links.
